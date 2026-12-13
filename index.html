@@ -11,7 +11,7 @@
 --red:#c8102e;--redd:#8f0b20;
 --bg:light-dark(#ffffff,#120809);--panel:light-dark(#f6f2f2,#1e1113);--line:light-dark(#e6dcdc,#3a2427);
 --ink:light-dark(#170b0d,#f6eeee);--mute:light-dark(#6b5a5c,#b9a6a8);--hi:light-dark(#fdecee,#3b1218)}
-:root{--ease:cubic-bezier(.22,1,.36,1);--fast:160ms;--enter:420ms}
+:root{--ease:cubic-bezier(.2,.8,.2,1);--ease-in:cubic-bezier(.22,1,.36,1);--m-in:150ms;--m-out:120ms;--m-press:90ms;--m-slide:240ms;--m-swap:200ms;--m-img:600ms;--m-img-out:400ms}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -31,8 +31,8 @@ header .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px "Chakra Petch",sans-serif}
 .brand img{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:cover}
 nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
-nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
-nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;position:relative;text-decoration:none;padding:0 12px;font-weight:600;font-size:15px}
+nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform var(--m-out) var(--ease)}
 
 /* destaque */
 .hero{background:var(--red);color:#fff}
@@ -56,7 +56,8 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
 .match{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
 .next .match{border-color:#eadede}
 .match:first-of-type{border-top:0}
-.team{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.team{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;overflow-wrap:break-word}
+@media(max-width:420px){.team{font-size:14px;gap:6px}.score{min-width:0;padding:4px 8px}.score.when{font-size:12px;max-width:64px}.match{gap:8px}}
 .team.away{flex-direction:row-reverse;text-align:right}
 .score{font:600 20px "Chakra Petch",sans-serif;min-width:64px;text-align:center;padding:4px 10px;border-radius:8px;background:var(--panel);font-variant-numeric:tabular-nums}
 .next .score{background:#f6f2f2}
@@ -83,8 +84,10 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
 /* jornadas */
 .tabs{display:flex;gap:8px;margin:20px 0 8px;flex-wrap:wrap}
 .tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 20px;border-radius:22px;border:2px solid var(--red);background:transparent;color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--red);color:#fff}
-.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.tabs{position:relative;isolation:isolate}
+.tabs .ind{position:absolute;left:0;top:0;border-radius:22px;background:var(--red);z-index:-1;transform-origin:0 0;pointer-events:none}
+.tabs button[aria-pressed=true]{color:#fff}
+.tabs:not(.has-ind) button[aria-pressed=true]{background:var(--red)}
 .round{max-width:760px}
 .round .wk{color:var(--mute);margin:6px 0 10px}
 .alt{background:var(--panel)}
@@ -134,16 +137,15 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
 
 /* página da equipa */
 a.nm,a.card{text-decoration:none;color:inherit}
-a.nm:hover span,a.nm:focus-visible span{text-decoration:underline}
-a.card{display:block;transition:background-color var(--fast) var(--ease),transform var(--fast) var(--ease)}a.card:hover{background:var(--hi)}a.card:active{transform:scale(.98)}
-a.card:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+a.card{display:block;border:1px solid transparent}
+.card .cw{display:block;width:96px;height:96px;margin:0 auto 10px;border-radius:12px;overflow:hidden}
+.card .cw>*{margin:0}
 
 .thero{background:var(--red);color:#fff}
 .thero .wrap{display:flex;gap:clamp(16px,4vw,36px);align-items:center;flex-wrap:wrap}
 .thero img{width:clamp(110px,18vw,170px);height:clamp(110px,18vw,170px);border-radius:20px;background:#fff;padding:8px;object-fit:contain}
 .thero h1{font-size:clamp(36px,6vw,56px)}
 .back{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600;text-decoration:none;margin-bottom:6px}
-.back:hover{text-decoration:underline}
 .figs{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .figs div{background:rgba(255,255,255,.14);border-radius:12px;padding:8px 14px;text-align:center;min-width:64px}
 .figs b{display:block;font:600 24px "Chakra Petch",sans-serif}
@@ -155,22 +157,50 @@ a.card:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .squad td.g{font:600 18px "Chakra Petch",sans-serif}
 .cap{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;font-weight:600;margin-left:6px;vertical-align:1px}
 h3.sec{font-size:24px}
-/* movimento */
-nav a,.tabs button,.back,a.nm span{transition:background-color var(--fast) var(--ease),color var(--fast) var(--ease),transform var(--fast) var(--ease)}
-.tabs button:hover{background:var(--hi)}.tabs button[aria-pressed=true]:hover{background:var(--red)}
-.tabs button:active,nav a:active{transform:scale(.97)}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.in{animation:rise var(--enter) var(--ease) both;animation-delay:calc(var(--i,0)*50ms)}
-.bar i{transform-origin:left;animation:grow 700ms var(--ease) both;animation-delay:calc(var(--i,0)*50ms + 120ms)}
-.tie .row,.table tbody tr{transition:background-color var(--fast) var(--ease)}
-.table tbody tr:hover{background:var(--panel)}
+/* movimento (taste-skill: entrada do topo, camada de hover/press, indicador das abas) */
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+header :focus-visible,.hero :focus-visible,.thero :focus-visible,footer :focus-visible,.soon :focus-visible{outline-color:#fff}
+.next :focus-visible{outline-color:var(--red)}
+.tabs button{transition:color var(--m-out) var(--ease),background-color var(--m-out) var(--ease),transform var(--m-out) var(--ease)}
+.tabs button:active{transform:translateY(1px) scale(.985);transition-duration:var(--m-press)}
+a.nm span,.back{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size var(--m-out) var(--ease)}
+a.card{transition:transform var(--m-out) var(--ease),border-color var(--m-out) var(--ease),box-shadow var(--m-out) var(--ease)}
+a.card:active{transform:translateY(0) scale(.985);transition-duration:var(--m-press)}
+.card .cw>*{transition:transform var(--m-img-out) var(--ease)}
+.table tbody tr{transition:background-color var(--m-out) var(--ease)}
+@media(hover:hover) and (pointer:fine){
+  nav a:hover::after{transform:scaleX(1);transform-origin:left;transition-duration:var(--m-in)}
+  .tabs button:hover{transform:translateY(-1px);transition-duration:var(--m-in)}
+  .tabs button:not([aria-pressed=true]):hover{color:var(--red)}
+  .tabs button:active{transform:translateY(1px) scale(.985)}
+  a.nm:hover span,.back:hover{background-size:100% 1px;transition-duration:var(--m-in)}
+  a.card:hover{transform:translateY(-2px);border-color:var(--line);box-shadow:0 8px 24px rgba(23,11,13,.1);transition-duration:180ms}
+  a.card:hover .cw>*{transform:scale(1.03);transition-duration:var(--m-img)}
+  .table tbody tr:hover{background:var(--panel);transition-duration:var(--m-in)}
+}
+nav a:focus-visible::after{transform:scaleX(1)}
+a.nm:focus-visible span,.back:focus-visible{background-size:100% 1px}
+.swap{animation:swap var(--m-swap) var(--ease) both}
+@keyframes swap{from{opacity:0}to{opacity:1}}
+/* entrada do topo, uma vez */
+.m-enter .hero h1 .w,.m-enter .thero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.m-enter .hero h1 .w>i,.m-enter .thero h1 .w>i{display:inline-block;font-style:normal;animation:wordup 700ms var(--ease-in) both;animation-delay:calc(var(--l,0)*80ms)}
+@keyframes wordup{from{transform:translateY(105%)}to{transform:none}}
+.m-enter .hero .up,.m-enter .thero .up{animation:fadeup 520ms var(--ease-in) both;animation-delay:calc(350ms + var(--k,0)*60ms)}
+@keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.m-enter .hero .next{animation:settle 900ms var(--ease-in) both}
+.m-enter .thero .wrap>img{animation:settle 900ms var(--ease-in) both}
+@keyframes settle{from{transform:scale(.98)}to{transform:none}}
+.bars.wait .bar i{transform:scaleX(0)}
+.bars.grow .bar i{transform-origin:left;animation:grow 900ms var(--ease-in) both;animation-delay:calc(var(--i,0)*50ms)}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 footer{background:var(--red);color:#fff;font-size:14px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('m-enter')</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -190,8 +220,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 <section class="hero band" id="inicio"><div class="wrap">
   <div>
     <h1>FEP League 26/27</h1>
-    <p id="heroSub">Resultados, classificação e marcadores da liga, atualizados a cada jornada.</p>
-    <div class="leader" id="leader"></div>
+    <p id="heroSub" class="up" style="--k:0">Resultados, classificação e marcadores da liga, atualizados a cada jornada.</p>
+    <div class="leader up" id="leader" style="--k:1"></div>
   </div>
   <div class="next">
     <h3 id="nextTitle">Próximos jogos</h3>
@@ -261,7 +291,20 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 <script>
 {
-const stagger=(el,sel)=>{if(!el)return;[...el.querySelectorAll(sel)].forEach((c,i)=>{c.classList.remove('in');void c.offsetWidth;c.style.setProperty('--i',Math.min(i,6));c.classList.add('in')})};
+const swap=el=>{if(!el)return;el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')};
+const words=h=>{if(!h||!document.documentElement.classList.contains('m-enter'))return;const t=h.textContent;h.setAttribute('aria-label',t);
+  h.innerHTML=t.split(' ').map((w,i)=>`<span class="w" aria-hidden="true"><i style="--l:${Math.min(i,3)}">${w.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</i></span>`).join(' ');
+  setTimeout(()=>{h.textContent=t;h.removeAttribute('aria-label')},1100)};
+const slide=(box,btn)=>{if(!box||!btn)return;let ind=box.querySelector('.ind');const nb={x:btn.offsetLeft,y:btn.offsetTop,w:btn.offsetWidth,h:btn.offsetHeight};
+  if(!ind){ind=document.createElement('span');ind.className='ind';ind.setAttribute('aria-hidden','true');box.prepend(ind);box.classList.add('has-ind')}
+  const o=ind._b;Object.assign(ind.style,{width:nb.w+'px',height:nb.h+'px',transition:'none'});
+  ind.style.transform=o?`translate(${o.x}px,${o.y}px) scale(${o.w/nb.w},${o.h/nb.h})`:`translate(${nb.x}px,${nb.y}px)`;
+  void ind.offsetWidth;ind.style.transition='transform var(--m-slide) var(--ease)';ind.style.transform=`translate(${nb.x}px,${nb.y}px)`;ind._b=nb};
+const place=()=>document.querySelectorAll('.tabs.has-ind').forEach(box=>{const ind=box.querySelector('.ind'),b=box.querySelector('[aria-pressed=true]');if(!b||!b.offsetWidth)return;ind._b=null;slide(box,b);ind.style.transition='none'});
+addEventListener('resize',place);
+const moment=()=>{const b=document.querySelector('.bars');if(!b||!document.documentElement.classList.contains('m-enter')||!('IntersectionObserver' in window))return;
+  b.classList.add('wait');const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();b.classList.remove('wait');b.classList.add('grow')}},{threshold:.35});io.observe(b)};
+words(document.querySelector('.hero h1'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const DAYS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 const parseD=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -322,7 +365,7 @@ function render(D){
     tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==n));
     const R=D.rounds.find(x=>x.n===n);
     const ms=D.matches.filter(m=>m.r===n).sort((a,b)=>(a.postponed-b.postponed)||((a.d||'9')+(a.t||'')).localeCompare((b.d||'9')+(b.t||'')));
-    document.getElementById('round').innerHTML=`<p class="wk">${esc(R?.week||'')}</p>`+ms.map(matchRow).join('');stagger(document.getElementById('round'),'.match');
+    document.getElementById('round').innerHTML=`<p class="wk">${esc(R?.week||'')}</p>`+ms.map(matchRow).join('');if(tabs._shown)swap(document.getElementById('round'));tabs._shown=1;slide(tabs,tabs.querySelector(`[data-r="${n}"]`));
   };
   tabs.innerHTML=D.rounds.map(r=>`<button type="button" id="tab-${r.n}" data-r="${r.n}" aria-pressed="false">Jornada ${r.n}</button>`).join('');
   tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.r)});
@@ -346,7 +389,7 @@ function render(D){
   // 5 ideal
   const IT=document.getElementById('itabs'),IB=document.getElementById('ideal5'),ID=D.ideal||[];
   const showI=n=>{const x=ID.find(i=>i.r===n);IT.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==n));
-    IB.innerHTML=`<img class="poster" src="${esc(x.img)}" alt="5 ideal da ${n}.ª jornada"><ol>${x.players.map(p=>`<li>${crest(p.t)}<div><b>${esc(short(p.p))}</b><span>${nm(p.t)}</span></div>${p.pos?`<span class="pos">${esc(p.pos)}</span>`:''}</li>`).join('')}</ol>`;stagger(IB,'.poster,li')};
+    IB.innerHTML=`<img class="poster" src="${esc(x.img)}" alt="5 ideal da ${n}.ª jornada"><ol>${x.players.map(p=>`<li>${crest(p.t)}<div><b>${esc(short(p.p))}</b><span>${nm(p.t)}</span></div>${p.pos?`<span class="pos">${esc(p.pos)}</span>`:''}</li>`).join('')}</ol>`;if(IT._shown)swap(IB);IT._shown=1;slide(IT,IT.querySelector(`[data-r="${n}"]`))};
   if(ID.length){IT.innerHTML=ID.map(i=>`<button type="button" id="itab-${i.r}" data-r="${i.r}" aria-pressed="false">Jornada ${i.r}</button>`).join('');
     IT.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showI(+b.dataset.r)});showI(ID.at(-1).r)}
   else document.getElementById('ideal').hidden=true;
@@ -366,7 +409,7 @@ function render(D){
 
   // equipas
   const pos=Object.fromEntries(st.map((r,i)=>[r.id,i+1]));
-  document.getElementById('teams').innerHTML=[...D.teams].sort((a,b)=>a.name.localeCompare(b.name,'pt')).map(t=>`<a class="card" href="#equipa-${esc(t.id)}">${crest(t.id,'')}<b>${esc(t.name)}</b><span>${pos[t.id]}.º lugar · ver plantel</span></a>`).join('');
+  document.getElementById('teams').innerHTML=[...D.teams].sort((a,b)=>a.name.localeCompare(b.name,'pt')).map(t=>`<a class="card" href="#equipa-${esc(t.id)}"><span class="cw">${crest(t.id,'')}</span><b>${esc(t.name)}</b><span>${pos[t.id]}.º lugar · ver plantel</span></a>`).join('');
 
   // página da equipa
   const stats=id=>{const ps={};for(const p of (T[id].players||[]))ps[p.n]={...p,j:0,g:0};
@@ -379,20 +422,20 @@ function render(D){
   const home=document.getElementById('home'),tv=document.getElementById('teamview');
   const route=()=>{const h=location.hash.slice(1);const id=h.startsWith('equipa-')?h.slice(7):null;
     if(id&&T[id]){const r=st.find(x=>x.id===id),i=st.indexOf(r)+1;
-      document.getElementById('tvHead').innerHTML=`${crest(id,'')}<div><a class="back" href="#equipas">← Todas as equipas</a><h1>${nm(id)}</h1><div class="figs"><div><b>${i}.º</b><span>lugar</span></div><div><b>${r.pts}</b><span>pontos</span></div><div><b>${r.j}</b><span>jogos</span></div><div><b>${r.v}-${r.e}-${r.d}</b><span>V-E-D</span></div><div><b>${r.gm}:${r.gs}</b><span>golos</span></div></div></div>`;
+      document.getElementById('tvHead').innerHTML=`${crest(id,'')}<div><a class="back up" style="--k:0" href="#equipas">← Todas as equipas</a><h1>${nm(id)}</h1><div class="figs up" style="--k:1"><div><b>${i}.º</b><span>lugar</span></div><div><b>${r.pts}</b><span>pontos</span></div><div><b>${r.j}</b><span>jogos</span></div><div><b>${r.v}-${r.e}-${r.d}</b><span>V-E-D</span></div><div><b>${r.gm}:${r.gs}</b><span>golos</span></div></div></div>`;
       const s=stats(id);
       document.getElementById('tvSquad').innerHTML=s.list.length?s.list.map(p=>`<tr><td>${esc(p.n)}${p.c?'<span class="cap" title="Capitão">C</span>':''}</td><td>${p.mvp||''}</td><td class="g">${p.g}</td></tr>`).join(''):'<tr><td colspan="3" class="note">Plantel por carregar.</td></tr>';
       document.getElementById('tvNote').textContent=s.list.some(p=>p.g)?'':'Os golos de cada jogador ainda não foram carregados.';
       document.getElementById('tvMatches').innerHTML=D.matches.filter(m=>m.h===id||m.a===id).sort((a,b)=>a.r-b.r).map(m=>`<p class="note" style="margin:12px 0 0">${m.r}.ª jornada</p>`+matchRow(m)).join('');
-      home.hidden=true;tv.hidden=false;stagger(tv,'#tvHead>*,.squad tbody tr,#tvMatches .match');window.scrollTo(0,0);document.title=T[id].name+' · FEP League';
+      home.hidden=true;tv.hidden=false;words(tv.querySelector('#tvHead h1'));window.scrollTo(0,0);document.title=T[id].name+' · FEP League';
     } else {const was=home.hidden;home.hidden=false;tv.hidden=true;document.title='FEP League';
-      if(was){const el=h&&document.getElementById(h);el?el.scrollIntoView():window.scrollTo(0,0)}}};
+      place();if(was){const el=h&&document.getElementById(h);el?el.scrollIntoView():window.scrollTo(0,0)}}};
   window.addEventListener('hashchange',route);route();
 
   const u=parseD(D.updated);document.getElementById('upd').textContent=`Atualizado a ${u.getDate()}/${u.getMonth()+1}/${u.getFullYear()}`;
 }
 
-fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{render(D);stagger(document.querySelector('.hero .wrap'),'h1,#heroSub,#leader,.next');stagger(document.getElementById('tbl'),'tr')}).catch(()=>{document.getElementById('heroSub').textContent='Não foi possível carregar os dados. Tenta recarregar a página.'});
+fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{render(D);moment()}).catch(()=>{document.getElementById('heroSub').textContent='Não foi possível carregar os dados. Tenta recarregar a página.'});
 }
 </script>
 </body>

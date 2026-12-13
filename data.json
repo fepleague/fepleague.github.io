@@ -1,0 +1,1839 @@
+{
+ "season": "2026/27",
+ "updated": "2026-12-12",
+ "teams": [
+  {
+   "id": "peperereka",
+   "name": "Atlético Peperereka",
+   "short": "Peperereka",
+   "players": [
+    {
+     "n": "Pedro Silva",
+     "c": true
+    },
+    {
+     "n": "Tiago Oliveira"
+    },
+    {
+     "n": "Gonçalo Araujo"
+    },
+    {
+     "n": "Afonso Touça"
+    },
+    {
+     "n": "Rui Santos"
+    },
+    {
+     "n": "Falcão"
+    },
+    {
+     "n": "Rodrigo Silva"
+    },
+    {
+     "n": "Martim Oliveira"
+    },
+    {
+     "n": "José Sousa"
+    },
+    {
+     "n": "Tiago Loureiro"
+    },
+    {
+     "n": "Miguel Abreu"
+    },
+    {
+     "n": "Francisco Pinheiro"
+    },
+    {
+     "n": "Rui Santos (2)"
+    }
+   ]
+  },
+  {
+   "id": "bay",
+   "name": "Baylevarnokusen",
+   "short": "Baylevarnokusen",
+   "players": [
+    {
+     "n": "Afonso Jerónimo Conde Pereira",
+     "c": true
+    },
+    {
+     "n": "Daniel Pinto"
+    },
+    {
+     "n": "Miguel Borges"
+    },
+    {
+     "n": "Nuno Fonseca"
+    },
+    {
+     "n": "Lucas Moura"
+    },
+    {
+     "n": "Miguel Fernandes"
+    },
+    {
+     "n": "Miguel Macedo"
+    },
+    {
+     "n": "André Henriques"
+    },
+    {
+     "n": "Miguel Lourenço"
+    },
+    {
+     "n": "Afonso Vieira"
+    },
+    {
+     "n": "Miguel Teixeira"
+    },
+    {
+     "n": "Francisco Pereira"
+    }
+   ]
+  },
+  {
+   "id": "bisaros",
+   "name": "Bisaros",
+   "short": "Bisaros",
+   "players": [
+    {
+     "n": "Hugo Fernandes"
+    },
+    {
+     "n": "Guilherme Oliveira"
+    },
+    {
+     "n": "Gonçalo Rocha"
+    },
+    {
+     "n": "Tomás Oliveira"
+    },
+    {
+     "n": "Rodrigo Correia"
+    },
+    {
+     "n": "Bernardo Brito"
+    },
+    {
+     "n": "Afonso Pinto"
+    },
+    {
+     "n": "Henrique Moreno"
+    },
+    {
+     "n": "Guilherme Camarinha"
+    },
+    {
+     "n": "Gonçalo Pires"
+    },
+    {
+     "n": "Pedro Morais"
+    },
+    {
+     "n": "João Moura"
+    },
+    {
+     "n": "Vicente Morais"
+    }
+   ]
+  },
+  {
+   "id": "botafofo",
+   "name": "Botafofo",
+   "short": "Botafofo",
+   "players": [
+    {
+     "n": "David Pinto",
+     "c": true
+    },
+    {
+     "n": "João Melo"
+    },
+    {
+     "n": "Tomás Arteiro"
+    },
+    {
+     "n": "Gaspar Pinho"
+    },
+    {
+     "n": "João Pinho"
+    },
+    {
+     "n": "João Fonseca"
+    },
+    {
+     "n": "Pedro Pereira"
+    },
+    {
+     "n": "Tomás Pinto"
+    },
+    {
+     "n": "Manuel Vidal"
+    },
+    {
+     "n": "Manuel Massena"
+    },
+    {
+     "n": "Tiago Martins"
+    },
+    {
+     "n": "Tiago Neiva"
+    }
+   ]
+  },
+  {
+   "id": "calica",
+   "name": "Calica",
+   "short": "Calica",
+   "players": [
+    {
+     "n": "Hugo Teixeira",
+     "c": true
+    },
+    {
+     "n": "Henrique Oliveira Guimarães"
+    },
+    {
+     "n": "Tiago Vilaça de Sousa Aires"
+    },
+    {
+     "n": "Henrique Ribeiro Bessa"
+    },
+    {
+     "n": "Diogo Gilsanz Pereira Barreto Costa"
+    },
+    {
+     "n": "Diogo André da Silva Almeida"
+    },
+    {
+     "n": "Nuno Duarte Ramos Teles dos Santos"
+    },
+    {
+     "n": "Ricardo Oliveira Lima"
+    },
+    {
+     "n": "Diogo Costa Santos"
+    },
+    {
+     "n": "Diogo Fernandes Pereira"
+    },
+    {
+     "n": "Lourenço Miguel Arteiro de Almeida Lopes"
+    },
+    {
+     "n": "Rodrigo Lima Fontão"
+    },
+    {
+     "n": "Tomás Lopes de Azevedo Fontes"
+    },
+    {
+     "n": "Luis Miguel Pereira Ferreira"
+    },
+    {
+     "n": "Francisco Maria Rocha Lima Campos Neto"
+    },
+    {
+     "n": "Afonso Soberano Paradela da Silva"
+    }
+   ]
+  },
+  {
+   "id": "comotuku",
+   "name": "Como Tuku",
+   "short": "Como Tuku",
+   "players": [
+    {
+     "n": "Afonso Pacheco"
+    },
+    {
+     "n": "António Sárria",
+     "c": true
+    },
+    {
+     "n": "Afonso Queirós"
+    },
+    {
+     "n": "Diogo Cunha"
+    },
+    {
+     "n": "Francisco Pacheco"
+    },
+    {
+     "n": "Guilherme Marques Bulhosa"
+    },
+    {
+     "n": "Rodrigo Celestino"
+    },
+    {
+     "n": "Gonçalo Mesquita"
+    },
+    {
+     "n": "Gonçalo Sobral"
+    },
+    {
+     "n": "Miguel Oliveira"
+    },
+    {
+     "n": "Miguel Maia"
+    },
+    {
+     "n": "Tiago Nunes"
+    },
+    {
+     "n": "João Grande"
+    },
+    {
+     "n": "Vasco Carvalho"
+    },
+    {
+     "n": "Manuel Gonçalves"
+    }
+   ]
+  },
+  {
+   "id": "fodentina",
+   "name": "Fodentina",
+   "short": "Fodentina",
+   "players": [
+    {
+     "n": "Lucas Pinto",
+     "c": true
+    },
+    {
+     "n": "João Matos"
+    },
+    {
+     "n": "Gonçalo Cunha"
+    },
+    {
+     "n": "Gonçalo Ferreira e Silva"
+    },
+    {
+     "n": "Alexandre Mendes"
+    },
+    {
+     "n": "Miguel Campos"
+    },
+    {
+     "n": "Afonso Silva"
+    },
+    {
+     "n": "Tomás Alves"
+    },
+    {
+     "n": "João Barros"
+    },
+    {
+     "n": "Gabriel Costa"
+    },
+    {
+     "n": "João Caramalho"
+    },
+    {
+     "n": "Rodrigo Matos"
+    },
+    {
+     "n": "Diogo Bastos"
+    },
+    {
+     "n": "Manuel Sousa"
+    },
+    {
+     "n": "José Santos"
+    },
+    {
+     "n": "Tomás Pestalozzi"
+    }
+   ]
+  },
+  {
+   "id": "gilminete",
+   "name": "Gil Minete",
+   "short": "Gil Minete",
+   "players": [
+    {
+     "n": "Francisco Coimbra",
+     "c": true
+    },
+    {
+     "n": "Rafael Esperanço"
+    },
+    {
+     "n": "Vasco Oliveira"
+    },
+    {
+     "n": "Henrique Neto"
+    },
+    {
+     "n": "Rafael Henriques"
+    },
+    {
+     "n": "Pedro Reis"
+    },
+    {
+     "n": "Guilherme Leite"
+    },
+    {
+     "n": "Vasco Gouveia"
+    },
+    {
+     "n": "David Ramos"
+    },
+    {
+     "n": "Afonso Amaral"
+    },
+    {
+     "n": "Ricardo Morais"
+    },
+    {
+     "n": "Miguel Santos"
+    },
+    {
+     "n": "Luis"
+    }
+   ]
+  },
+  {
+   "id": "junior",
+   "name": "Junior FC",
+   "short": "Junior FC",
+   "players": [
+    {
+     "n": "Francisco Cruz",
+     "c": true
+    },
+    {
+     "n": "Rodrigo Paiva"
+    },
+    {
+     "n": "Francisco Braga"
+    },
+    {
+     "n": "Tiago Reis"
+    },
+    {
+     "n": "Miguel Valente"
+    },
+    {
+     "n": "Rúben Magalhães"
+    },
+    {
+     "n": "Pedro Almeida"
+    },
+    {
+     "n": "João Macedo"
+    },
+    {
+     "n": "Dinis Neto"
+    },
+    {
+     "n": "Hugo Teixeira"
+    },
+    {
+     "n": "Afonso Lavrador"
+    },
+    {
+     "n": "Guilherme Correia"
+    },
+    {
+     "n": "Gonçalo Aguiar"
+    },
+    {
+     "n": "Vicente Grancho"
+    },
+    {
+     "n": "Manuel Martinho"
+    }
+   ]
+  },
+  {
+   "id": "nut",
+   "name": "Nut",
+   "short": "Nut",
+   "players": [
+    {
+     "n": "Nuno Branco"
+    },
+    {
+     "n": "Afonso Martins"
+    },
+    {
+     "n": "Bruno Miranda"
+    },
+    {
+     "n": "Tiago Campas"
+    },
+    {
+     "n": "Tiago Carneiro"
+    },
+    {
+     "n": "Diogo Rebelo"
+    },
+    {
+     "n": "Duarte Ribeiro"
+    },
+    {
+     "n": "Guilherme Fortuna"
+    },
+    {
+     "n": "Gonçalo Ribeiro"
+    },
+    {
+     "n": "Lucas Castro"
+    },
+    {
+     "n": "Bernardo Riesenberger"
+    },
+    {
+     "n": "Rui Neto"
+    },
+    {
+     "n": "Francisco Marques"
+    },
+    {
+     "n": "José Coelho"
+    },
+    {
+     "n": "Rodrigo Bessa",
+     "c": true
+    },
+    {
+     "n": "Miguel Garcia"
+    }
+   ]
+  },
+  {
+   "id": "redballs",
+   "name": "Red Balls",
+   "short": "Red Balls",
+   "players": [
+    {
+     "n": "João Miguel Maio Pinho",
+     "c": true
+    },
+    {
+     "n": "Miguel Luís Gonçalves Ferreira"
+    },
+    {
+     "n": "Rui Carlos Sá Dias"
+    },
+    {
+     "n": "Miguel Albino Pires Marcos Raposo"
+    },
+    {
+     "n": "André Francisco Costa e Brito"
+    },
+    {
+     "n": "Dinis de Carvalho Neves"
+    },
+    {
+     "n": "José Henrique Cardoso Oliveira"
+    },
+    {
+     "n": "Afonso Pontinha Castilho"
+    },
+    {
+     "n": "Rafael Cunha Lopes"
+    },
+    {
+     "n": "João Miguel Pires Fonseca"
+    },
+    {
+     "n": "Pedro Jorge Pereira Ferreira"
+    },
+    {
+     "n": "Diogo Afonso Fonseca Ferreirinha Pinto"
+    },
+    {
+     "n": "Tiago Manuel da Silva Martins"
+    },
+    {
+     "n": "Rita Rodrigues Loureiro"
+    }
+   ]
+  },
+  {
+   "id": "tacanelas",
+   "name": "Tacanelas",
+   "short": "Tacanelas",
+   "players": [
+    {
+     "n": "Henrique Chaves",
+     "c": true
+    },
+    {
+     "n": "João Costa"
+    },
+    {
+     "n": "Duarte Cipriano"
+    },
+    {
+     "n": "Afonso Rocha"
+    },
+    {
+     "n": "Tiago Monteiro"
+    },
+    {
+     "n": "Lucas Faria"
+    },
+    {
+     "n": "Alexandre Costa"
+    },
+    {
+     "n": "David Luz"
+    },
+    {
+     "n": "Rodrigo Ferreira"
+    },
+    {
+     "n": "Bruno Rodrigues"
+    },
+    {
+     "n": "Rui Neves"
+    },
+    {
+     "n": "André Lopes"
+    },
+    {
+     "n": "Dinis Martins"
+    },
+    {
+     "n": "Alexandre Cruz"
+    },
+    {
+     "n": "João Malheiro"
+    }
+   ]
+  },
+  {
+   "id": "tafep",
+   "name": "Tafep",
+   "short": "Tafep",
+   "players": [
+    {
+     "n": "Tomás Costa",
+     "c": true
+    },
+    {
+     "n": "Francisco Rocha"
+    },
+    {
+     "n": "Francisco Silva"
+    },
+    {
+     "n": "João Oliveira"
+    },
+    {
+     "n": "Tomás Felisberto"
+    },
+    {
+     "n": "João Rocha"
+    },
+    {
+     "n": "Afonso Azevedo"
+    },
+    {
+     "n": "Manuel Nascimento"
+    },
+    {
+     "n": "Pedro Guimarães"
+    },
+    {
+     "n": "André Braga"
+    },
+    {
+     "n": "Rui Santos"
+    },
+    {
+     "n": "Tomás Barreiro"
+    },
+    {
+     "n": "André Areal"
+    },
+    {
+     "n": "Martim Barra"
+    },
+    {
+     "n": "Martim Barroso"
+    }
+   ]
+  },
+  {
+   "id": "tounela",
+   "name": "Tounela",
+   "short": "Tounela",
+   "players": [
+    {
+     "n": "Tiago Rodrigues",
+     "c": true
+    },
+    {
+     "n": "João Torres"
+    },
+    {
+     "n": "Duarte Carreira"
+    },
+    {
+     "n": "David Wang"
+    },
+    {
+     "n": "Pedro Borges"
+    },
+    {
+     "n": "Pedro Carvalho"
+    },
+    {
+     "n": "Francisco Ferreira"
+    },
+    {
+     "n": "Gonçalo Maia"
+    },
+    {
+     "n": "Bruno Ye Jin"
+    },
+    {
+     "n": "Tomás Miranda"
+    },
+    {
+     "n": "Rodrigo Maia"
+    },
+    {
+     "n": "Gustavo Magalhães"
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "n": 1,
+   "week": "23 a 27 de novembro"
+  },
+  {
+   "n": 2,
+   "week": "30 de novembro a 4 de dezembro"
+  },
+  {
+   "n": 3,
+   "week": "7 a 11 de dezembro"
+  },
+  {
+   "n": 4,
+   "week": ""
+  },
+  {
+   "n": 5,
+   "week": ""
+  },
+  {
+   "n": 6,
+   "week": ""
+  },
+  {
+   "n": 7,
+   "week": ""
+  }
+ ],
+ "matches": [
+  {
+   "r": 1,
+   "h": "redballs",
+   "a": "comotuku",
+   "hs": 1,
+   "as": 12,
+   "goals": [
+    {
+     "t": "comotuku",
+     "p": "Rodrigo Celestino",
+     "n": 2
+    }
+   ],
+   "mvp": {
+    "t": "comotuku",
+    "p": "Rodrigo Celestino"
+   }
+  },
+  {
+   "r": 1,
+   "h": "tafep",
+   "a": "fodentina",
+   "hs": 4,
+   "as": 3,
+   "mvp": {
+    "t": "tafep",
+    "p": "Francisco Rocha"
+   }
+  },
+  {
+   "r": 1,
+   "h": "bisaros",
+   "a": "botafofo",
+   "hs": 8,
+   "as": 4,
+   "goals": [
+    {
+     "t": "bisaros",
+     "p": "Tomás Oliveira",
+     "n": 4
+    },
+    {
+     "t": "bisaros",
+     "p": "Rodrigo Correia",
+     "n": 2
+    },
+    {
+     "t": "bisaros",
+     "p": "Afonso Pinto",
+     "n": 1
+    },
+    {
+     "t": "bisaros",
+     "og": "João Fonseca",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "David Pinto",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "João Melo",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Tomás Arteiro",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Pedro Pereira",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "bisaros",
+    "p": "Afonso Pinto"
+   }
+  },
+  {
+   "r": 1,
+   "h": "bay",
+   "a": "peperereka",
+   "d": "2026-11-26",
+   "t": "15:00",
+   "hs": 1,
+   "as": 4,
+   "goals": [
+    {
+     "t": "bay",
+     "p": "André Henriques",
+     "n": 1
+    },
+    {
+     "t": "peperereka",
+     "p": "Falcão",
+     "n": 2
+    },
+    {
+     "t": "peperereka",
+     "p": "Martim Oliveira",
+     "n": 2
+    }
+   ],
+   "mvp": {
+    "t": "peperereka",
+    "p": "Martim Oliveira"
+   }
+  },
+  {
+   "r": 1,
+   "h": "gilminete",
+   "a": "tounela",
+   "d": "2026-11-26",
+   "t": "16:00",
+   "hs": 3,
+   "as": 7,
+   "goals": [
+    {
+     "t": "tounela",
+     "p": "Gonçalo Maia",
+     "n": 2
+    },
+    {
+     "t": "tounela",
+     "p": "Tiago Rodrigues",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "David Wang",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "Francisco Ferreira",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "Tomás Miranda",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "Rodrigo Maia",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Francisco Coimbra",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Vasco Gouveia",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Henrique Neto",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "tounela",
+    "p": "Gonçalo Maia"
+   }
+  },
+  {
+   "r": 1,
+   "h": "nut",
+   "a": "tacanelas",
+   "d": "2026-11-27",
+   "t": "14:00",
+   "hs": 4,
+   "as": 1,
+   "goals": [
+    {
+     "t": "tacanelas",
+     "p": "Alexandre Cruz",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Miguel Garcia",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Tiago Carneiro",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Duarte Ribeiro",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Rodrigo Bessa",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "nut",
+    "p": "Miguel Garcia"
+   }
+  },
+  {
+   "r": 1,
+   "h": "calica",
+   "a": "junior",
+   "d": "2026-11-27",
+   "t": "15:00",
+   "hs": 3,
+   "as": 1,
+   "goals": [
+    {
+     "t": "calica",
+     "p": "Diogo Gilsanz Pereira Barreto Costa",
+     "n": 1
+    },
+    {
+     "t": "calica",
+     "p": "Diogo Fernandes Pereira",
+     "n": 1
+    },
+    {
+     "t": "calica",
+     "p": "Tomás Lopes de Azevedo Fontes",
+     "n": 1
+    },
+    {
+     "t": "junior",
+     "p": "João Macedo",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "calica",
+    "p": "Diogo Fernandes Pereira"
+   }
+  },
+  {
+   "r": 2,
+   "h": "tacanelas",
+   "a": "fodentina",
+   "d": "2026-12-02",
+   "t": "14:00",
+   "hs": 2,
+   "as": 8,
+   "goals": [
+    {
+     "t": "tacanelas",
+     "p": "Alexandre Cruz",
+     "n": 1
+    },
+    {
+     "t": "tacanelas",
+     "p": "Alexandre Costa",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Alexandre Mendes",
+     "n": 2
+    },
+    {
+     "t": "fodentina",
+     "p": "Miguel Campos",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "João Caramalho",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Rodrigo Matos",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Diogo Bastos",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "João Matos",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Tomás Alves",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "fodentina",
+    "p": "Alexandre Mendes"
+   }
+  },
+  {
+   "r": 2,
+   "h": "botafofo",
+   "a": "tounela",
+   "d": "2026-12-02",
+   "t": "15:00",
+   "hs": 8,
+   "as": 3,
+   "goals": [
+    {
+     "t": "tounela",
+     "p": "Gonçalo Maia",
+     "n": 2
+    },
+    {
+     "t": "tounela",
+     "p": "Rodrigo Maia",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "João Pinho",
+     "n": 3
+    },
+    {
+     "t": "botafofo",
+     "p": "David Pinto",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Gaspar Pinho",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Tiago Martins",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Tomás Pinto",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Pedro Pereira",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "botafofo",
+    "p": "João Pinho"
+   }
+  },
+  {
+   "r": 2,
+   "h": "junior",
+   "a": "bay",
+   "d": "2026-12-03",
+   "t": "13:00",
+   "hs": 5,
+   "as": 3,
+   "goals": [
+    {
+     "t": "junior",
+     "p": "Francisco Cruz",
+     "n": 4
+    },
+    {
+     "t": "junior",
+     "p": "Dinis Neto",
+     "n": 1
+    },
+    {
+     "t": "bay",
+     "p": "Nuno Fonseca",
+     "n": 2
+    },
+    {
+     "t": "bay",
+     "p": "André Henriques",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "junior",
+    "p": "Pedro Almeida"
+   }
+  },
+  {
+   "r": 2,
+   "h": "nut",
+   "a": "redballs",
+   "d": "2026-12-03",
+   "t": "14:15",
+   "hs": 8,
+   "as": 0,
+   "goals": [
+    {
+     "t": "nut",
+     "p": "Miguel Garcia",
+     "n": 3
+    },
+    {
+     "t": "nut",
+     "p": "Rui Neto",
+     "n": 2
+    },
+    {
+     "t": "nut",
+     "p": "Duarte Ribeiro",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Guilherme Fortuna",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Tiago Carneiro",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "nut",
+    "p": "Miguel Garcia"
+   }
+  },
+  {
+   "r": 2,
+   "h": "peperereka",
+   "a": "gilminete",
+   "d": "2026-12-03",
+   "t": "15:00",
+   "hs": 2,
+   "as": 1,
+   "goals": [
+    {
+     "t": "peperereka",
+     "p": "Rui Santos",
+     "n": 1
+    },
+    {
+     "t": "peperereka",
+     "p": "Falcão",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Francisco Coimbra",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "gilminete",
+    "p": "Miguel Santos"
+   }
+  },
+  {
+   "r": 2,
+   "h": "tafep",
+   "a": "calica",
+   "d": "2026-12-04",
+   "t": "14:00",
+   "hs": 1,
+   "as": 11,
+   "goals": [
+    {
+     "t": "calica",
+     "p": "Henrique Oliveira Guimarães",
+     "n": 1
+    },
+    {
+     "t": "calica",
+     "p": "Henrique Ribeiro Bessa",
+     "n": 1
+    },
+    {
+     "t": "calica",
+     "p": "Tomás Lopes de Azevedo Fontes",
+     "n": 3
+    },
+    {
+     "t": "calica",
+     "p": "Diogo André da Silva Almeida",
+     "n": 2
+    },
+    {
+     "t": "calica",
+     "p": "Ricardo Oliveira Lima",
+     "n": 2
+    },
+    {
+     "t": "calica",
+     "p": "Diogo Fernandes Pereira",
+     "n": 2
+    },
+    {
+     "t": "tafep",
+     "p": "Tomás Costa",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "calica",
+    "p": "Diogo André da Silva Almeida"
+   }
+  },
+  {
+   "r": 2,
+   "h": "comotuku",
+   "a": "bisaros",
+   "postponed": true
+  },
+  {
+   "r": 3,
+   "h": "bisaros",
+   "a": "nut",
+   "d": "2026-12-09",
+   "t": "13:00",
+   "hs": 3,
+   "as": 7,
+   "goals": [
+    {
+     "t": "bisaros",
+     "p": "Gonçalo Pires",
+     "n": 1
+    },
+    {
+     "t": "bisaros",
+     "p": "João Moura",
+     "n": 1
+    },
+    {
+     "t": "bisaros",
+     "p": "Vicente Morais",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Duarte Ribeiro",
+     "n": 3
+    },
+    {
+     "t": "nut",
+     "p": "Miguel Garcia",
+     "n": 2
+    },
+    {
+     "t": "nut",
+     "p": "Gonçalo Ribeiro",
+     "n": 1
+    },
+    {
+     "t": "nut",
+     "p": "Guilherme Fortuna",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "nut",
+    "p": "Duarte Ribeiro"
+   }
+  },
+  {
+   "r": 3,
+   "h": "redballs",
+   "a": "fodentina",
+   "d": "2026-12-09",
+   "t": "14:00",
+   "hs": 1,
+   "as": 7,
+   "goals": [
+    {
+     "t": "redballs",
+     "p": "Miguel Luís Gonçalves Ferreira",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "João Caramalho",
+     "n": 2
+    },
+    {
+     "t": "fodentina",
+     "p": "Gonçalo Cunha",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Afonso Silva",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Rodrigo Matos",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Tomás Alves",
+     "n": 1
+    },
+    {
+     "t": "fodentina",
+     "p": "Gabriel Costa",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "fodentina",
+    "p": "João Caramalho"
+   }
+  },
+  {
+   "r": 3,
+   "h": "tounela",
+   "a": "comotuku",
+   "d": "2026-12-10",
+   "t": "14:00",
+   "hs": 3,
+   "as": 11,
+   "goals": [
+    {
+     "t": "tounela",
+     "p": "Tiago Rodrigues",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "Francisco Ferreira",
+     "n": 1
+    },
+    {
+     "t": "tounela",
+     "p": "Gonçalo Maia",
+     "n": 1
+    },
+    {
+     "t": "comotuku",
+     "p": "Rodrigo Celestino",
+     "n": 4
+    },
+    {
+     "t": "comotuku",
+     "p": "João Grande",
+     "n": 3
+    },
+    {
+     "t": "comotuku",
+     "p": "Diogo Cunha",
+     "n": 1
+    },
+    {
+     "t": "comotuku",
+     "p": "Gonçalo Mesquita",
+     "n": 1
+    },
+    {
+     "t": "comotuku",
+     "p": "Gonçalo Sobral",
+     "n": 1
+    },
+    {
+     "t": "comotuku",
+     "og": null,
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "comotuku",
+    "p": "João Grande"
+   }
+  },
+  {
+   "r": 3,
+   "h": "peperereka",
+   "a": "junior",
+   "d": "2026-12-11",
+   "t": "15:00",
+   "hs": 7,
+   "as": 2,
+   "goals": [
+    {
+     "t": "peperereka",
+     "p": "Falcão",
+     "n": 2
+    },
+    {
+     "t": "peperereka",
+     "p": "José Sousa",
+     "n": 2
+    },
+    {
+     "t": "peperereka",
+     "p": "Tiago Oliveira",
+     "n": 1
+    },
+    {
+     "t": "peperereka",
+     "p": "Gonçalo Araujo",
+     "n": 1
+    },
+    {
+     "t": "peperereka",
+     "p": "Tiago Loureiro",
+     "n": 1
+    },
+    {
+     "t": "junior",
+     "p": "João Macedo",
+     "n": 1
+    },
+    {
+     "t": "junior",
+     "p": "Vicente Grancho",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "peperereka",
+    "p": "Falcão"
+   }
+  },
+  {
+   "r": 3,
+   "h": "botafofo",
+   "a": "gilminete",
+   "d": "2026-12-11",
+   "t": "16:00",
+   "hs": 4,
+   "as": 2,
+   "goals": [
+    {
+     "t": "botafofo",
+     "p": "Tiago Neiva",
+     "n": 2
+    },
+    {
+     "t": "botafofo",
+     "p": "Tiago Martins",
+     "n": 1
+    },
+    {
+     "t": "botafofo",
+     "p": "Pedro Pereira",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Francisco Coimbra",
+     "n": 1
+    },
+    {
+     "t": "gilminete",
+     "p": "Vasco Oliveira",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "botafofo",
+    "p": "Tiago Neiva"
+   }
+  },
+  {
+   "r": 3,
+   "h": "tafep",
+   "a": "bay",
+   "postponed": true
+  },
+  {
+   "r": 3,
+   "h": "calica",
+   "a": "tacanelas",
+   "postponed": true
+  },
+  {
+   "r": 4,
+   "h": "tacanelas",
+   "a": "bay"
+  },
+  {
+   "r": 4,
+   "h": "gilminete",
+   "a": "comotuku"
+  },
+  {
+   "r": 4,
+   "h": "junior",
+   "a": "tafep"
+  },
+  {
+   "r": 4,
+   "h": "botafofo",
+   "a": "peperereka"
+  },
+  {
+   "r": 4,
+   "h": "tounela",
+   "a": "nut"
+  },
+  {
+   "r": 4,
+   "h": "redballs",
+   "a": "calica"
+  },
+  {
+   "r": 4,
+   "h": "bisaros",
+   "a": "fodentina"
+  },
+  {
+   "r": 5,
+   "h": "bay",
+   "a": "redballs"
+  },
+  {
+   "r": 5,
+   "h": "gilminete",
+   "a": "nut"
+  },
+  {
+   "r": 5,
+   "h": "tacanelas",
+   "a": "junior"
+  },
+  {
+   "r": 5,
+   "h": "comotuku",
+   "a": "botafofo"
+  },
+  {
+   "r": 5,
+   "h": "tafep",
+   "a": "peperereka"
+  },
+  {
+   "r": 5,
+   "h": "fodentina",
+   "a": "tounela"
+  },
+  {
+   "r": 5,
+   "h": "bisaros",
+   "a": "calica"
+  },
+  {
+   "r": 6,
+   "h": "bay",
+   "a": "bisaros"
+  },
+  {
+   "r": 6,
+   "h": "fodentina",
+   "a": "gilminete"
+  },
+  {
+   "r": 6,
+   "h": "junior",
+   "a": "redballs"
+  },
+  {
+   "r": 6,
+   "h": "nut",
+   "a": "botafofo"
+  },
+  {
+   "r": 6,
+   "h": "tafep",
+   "a": "tacanelas"
+  },
+  {
+   "r": 6,
+   "h": "peperereka",
+   "a": "comotuku"
+  },
+  {
+   "r": 6,
+   "h": "tounela",
+   "a": "calica"
+  },
+  {
+   "r": 7,
+   "h": "tounela",
+   "a": "bay"
+  },
+  {
+   "r": 7,
+   "h": "calica",
+   "a": "gilminete"
+  },
+  {
+   "r": 7,
+   "h": "junior",
+   "a": "bisaros"
+  },
+  {
+   "r": 7,
+   "h": "fodentina",
+   "a": "botafofo"
+  },
+  {
+   "r": 7,
+   "h": "redballs",
+   "a": "tafep"
+  },
+  {
+   "r": 7,
+   "h": "comotuku",
+   "a": "nut"
+  },
+  {
+   "r": 7,
+   "h": "peperereka",
+   "a": "tacanelas"
+  }
+ ],
+ "cup": {
+  "note": "Eliminatórias a jogo único. Tounela e Atlético Peperereka isentos da 1.ª eliminatória.",
+  "rounds": [
+   {
+    "name": "1.ª eliminatória",
+    "when": "Fevereiro, semana a definir",
+    "games": [
+     {
+      "id": "1",
+      "h": "bay",
+      "a": "gilminete"
+     },
+     {
+      "id": "2",
+      "h": "junior",
+      "a": "botafofo"
+     },
+     {
+      "id": "3",
+      "h": "tafep",
+      "a": "comotuku"
+     },
+     {
+      "id": "4",
+      "h": "tacanelas",
+      "a": "nut"
+     },
+     {
+      "id": "5",
+      "h": "redballs",
+      "a": "fodentina"
+     },
+     {
+      "id": "6",
+      "h": "bisaros",
+      "a": "calica"
+     }
+    ]
+   },
+   {
+    "name": "Quartos de final",
+    "when": "1 a 5 de março",
+    "games": [
+     {
+      "id": "Q1",
+      "h": "tounela",
+      "a": {
+       "w": "1"
+      }
+     },
+     {
+      "id": "Q2",
+      "h": {
+       "w": "2"
+      },
+      "a": {
+       "w": "3"
+      }
+     },
+     {
+      "id": "Q3",
+      "h": "peperereka",
+      "a": {
+       "w": "4"
+      }
+     },
+     {
+      "id": "Q4",
+      "h": {
+       "w": "5"
+      },
+      "a": {
+       "w": "6"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Meias-finais",
+    "when": "Final Four · 30 de abril",
+    "games": [
+     {
+      "id": "MF1",
+      "h": {
+       "w": "Q1"
+      },
+      "a": {
+       "w": "Q2"
+      }
+     },
+     {
+      "id": "MF2",
+      "h": {
+       "w": "Q3"
+      },
+      "a": {
+       "w": "Q4"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Final",
+    "when": "30 de abril",
+    "games": [
+     {
+      "id": "F",
+      "h": {
+       "w": "MF1"
+      },
+      "a": {
+       "w": "MF2"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "ideal": [
+  {
+   "r": 1,
+   "img": "ideal/j1.webp",
+   "players": [
+    {
+     "t": "redballs",
+     "p": "Rita Rodrigues Loureiro",
+     "pos": "GR"
+    },
+    {
+     "t": "calica",
+     "p": "Diogo Fernandes Pereira"
+    },
+    {
+     "t": "bisaros",
+     "p": "Afonso Pinto"
+    },
+    {
+     "t": "comotuku",
+     "p": "Rodrigo Celestino"
+    },
+    {
+     "t": "peperereka",
+     "p": "Martim Oliveira"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "img": "ideal/j2.webp",
+   "players": [
+    {
+     "t": "gilminete",
+     "p": "Miguel Santos",
+     "pos": "GR"
+    },
+    {
+     "t": "calica",
+     "p": "Diogo André da Silva Almeida"
+    },
+    {
+     "t": "botafofo",
+     "p": "João Pinho"
+    },
+    {
+     "t": "junior",
+     "p": "Francisco Cruz"
+    },
+    {
+     "t": "nut",
+     "p": "Miguel Garcia"
+    }
+   ]
+  }
+ ]
+}

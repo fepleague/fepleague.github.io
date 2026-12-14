@@ -184,17 +184,20 @@ a.nm:focus-visible span,.back:focus-visible{background-size:100% 1px}
 @keyframes swap{from{opacity:0}to{opacity:1}}
 /* entrada do topo, uma vez */
 .m-enter .hero h1 .w,.m-enter .thero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
-.m-enter .hero h1 .w>i,.m-enter .thero h1 .w>i{display:inline-block;font-style:normal;animation:wordup 700ms var(--ease-in) both;animation-delay:calc(var(--l,0)*80ms)}
+.m-enter .hero h1 .w>i,.m-enter .thero h1 .w>i{display:inline-block;font-style:normal;animation:wordup 1000ms var(--ease-in) both;animation-delay:calc(150ms + var(--l,0)*180ms)}
 @keyframes wordup{from{transform:translateY(105%)}to{transform:none}}
-.m-enter .hero .up,.m-enter .thero .up{animation:fadeup 520ms var(--ease-in) both;animation-delay:calc(350ms + var(--k,0)*60ms)}
+.m-enter .hero .up,.m-enter .thero .up{animation:fadeup 900ms var(--ease-in) both;animation-delay:calc(800ms + var(--k,0)*250ms)}
 @keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.m-enter .hero .next{animation:settle 900ms var(--ease-in) both}
+.m-enter .hero .next{animation:cardin 1000ms var(--ease-in) 1300ms both}
+@keyframes cardin{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.m-enter .next h3,.m-enter .next .sub{animation:fadeup 800ms var(--ease-in) 1500ms both}
+.m-enter .next .match{animation:fadeup 800ms var(--ease-in) both}
 .m-enter .thero .wrap>img{animation:settle 900ms var(--ease-in) both}
 @keyframes settle{from{transform:scale(.98)}to{transform:none}}
-.rv>*{opacity:0;transform:translateY(16px);transition:opacity 800ms var(--ease-in),transform 800ms var(--ease-in);transition-delay:calc(var(--k,0)*90ms)}
+.rv>*{opacity:0;transform:translateY(16px);transition:opacity 1000ms var(--ease-in),transform 1000ms var(--ease-in);transition-delay:calc(var(--k,0)*150ms)}
 .rv.shown>*{opacity:1;transform:none}
 .rv-init>*,.rv-init .table tbody tr{transition:none!important}
-.rv .table tbody tr{opacity:0;transform:translateY(8px);transition:opacity 600ms var(--ease-in),transform 600ms var(--ease-in),background-color var(--m-out) var(--ease);transition-delay:calc(180ms + var(--r,0)*40ms)}
+.rv .table tbody tr{opacity:0;transform:translateY(10px);transition:opacity 800ms var(--ease-in),transform 800ms var(--ease-in),background-color var(--m-out) var(--ease);transition-delay:calc(350ms + var(--r,0)*70ms)}
 .rv.shown .table tbody tr{opacity:1;transform:none}
 .rv.shown .table tbody tr:hover{transition-delay:0s}
 .bars.wait .bar i{transform:scaleX(0)}
@@ -308,9 +311,10 @@ const slide=(box,btn)=>{if(!box||!btn)return;let ind=box.querySelector('.ind');c
   void ind.offsetWidth;ind.style.transition='transform var(--m-slide) var(--ease)';ind.style.transform=`translate(${nb.x}px,${nb.y}px)`;ind._b=nb};
 const place=()=>document.querySelectorAll('.tabs.has-ind').forEach(box=>{const ind=box.querySelector('.ind'),b=box.querySelector('[aria-pressed=true]');if(!b||!b.offsetWidth)return;ind._b=null;slide(box,b);ind.style.transition='none'});
 addEventListener('resize',place);
+const HERO_END=2900;
 const reveal=()=>{if(!document.documentElement.classList.contains('m-enter')||!('IntersectionObserver' in window))return;
   const ws=[...document.querySelectorAll('#home>section:not(.hero)>.wrap')];
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px',threshold:.08});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);const w=e.target,t=Math.max(0,HERO_END-performance.now());t?setTimeout(()=>w.classList.add('shown'),t):w.classList.add('shown')}}),{rootMargin:'0px 0px -10% 0px',threshold:.08});
   ws.forEach(w=>{[...w.children].forEach((c,i)=>c.style.setProperty('--k',Math.min(i,4)));w.querySelectorAll('.table tbody tr').forEach((r,i)=>r.style.setProperty('--r',Math.min(i,14)));w.classList.add('rv','rv-init')});void document.body.offsetWidth;ws.forEach(w=>{w.classList.remove('rv-init');io.observe(w)});};
 const moment=()=>{const b=document.querySelector('.bars');if(!b||!document.documentElement.classList.contains('m-enter')||!('IntersectionObserver' in window))return;
   b.classList.add('wait');const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();b.classList.remove('wait');b.classList.add('grow')}},{threshold:.35});io.observe(b)};
@@ -367,6 +371,7 @@ function render(D){
   else{const rs=[...new Set(up.map(m=>m.r))];sub=rs.map(r=>r+'.ª jornada').join(' e ')}
   document.getElementById('nextSub').textContent=sub;
   document.getElementById('nextList').innerHTML=up.slice(0,6).map(matchRow).join('')||'<p class="sub">Sem jogos marcados.</p>';
+  document.querySelectorAll('#nextList .match').forEach((m,i)=>m.style.animationDelay=Math.max(0,1700+i*160-performance.now())+'ms');
 
   // jornadas
   const tabs=document.getElementById('tabs');

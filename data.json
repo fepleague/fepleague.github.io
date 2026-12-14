@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "teams": [
   {
    "id": "peperereka",
@@ -1832,6 +1832,33 @@
     {
      "t": "nut",
      "p": "Miguel Garcia"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "img": "ideal/j3.webp",
+   "players": [
+    {
+     "t": "fodentina",
+     "p": "Gonçalo Ferreira e Silva",
+     "pos": "GR"
+    },
+    {
+     "t": "botafofo",
+     "p": "Tiago Neiva"
+    },
+    {
+     "t": "comotuku",
+     "p": "João Grande"
+    },
+    {
+     "t": "nut",
+     "p": "Duarte Ribeiro"
+    },
+    {
+     "t": "peperereka",
+     "p": "Falcão"
     }
    ]
   }

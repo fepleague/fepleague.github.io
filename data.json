@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-14",
+ "updated": "2026-12-19",
  "teams": [
   {
    "id": "peperereka",
@@ -1519,7 +1519,40 @@
    "r": 3,
    "h": "calica",
    "a": "tacanelas",
-   "postponed": true
+   "hs": 8,
+   "as": 2,
+   "goals": [
+    {
+     "t": "calica",
+     "p": "Francisco Maria Rocha Lima Campos Neto",
+     "n": 4
+    },
+    {
+     "t": "calica",
+     "p": "Diogo André da Silva Almeida",
+     "n": 3
+    },
+    {
+     "t": "calica",
+     "p": "Tomás Lopes de Azevedo Fontes",
+     "n": 1
+    },
+    {
+     "t": "tacanelas",
+     "p": "Alexandre Cruz",
+     "n": 1
+    },
+    {
+     "t": "tacanelas",
+     "p": "Henrique Chaves",
+     "n": 1
+    }
+   ],
+   "mvp": {
+    "t": "calica",
+    "p": "Francisco Maria Rocha Lima Campos Neto"
+   },
+   "d": "2026-12-19"
   },
   {
    "r": 4,

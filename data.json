@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "teams": [
   {
    "id": "peperereka",
@@ -746,6 +746,11 @@
     {
      "t": "comotuku",
      "p": "Rodrigo Celestino",
+     "n": 2
+    },
+    {
+     "t": "comotuku",
+     "p": "João Grande",
      "n": 2
     }
    ],

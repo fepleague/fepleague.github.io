@@ -209,6 +209,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link rel="stylesheet" href="xmas.css">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('m-enter')</script>
 </head>
 <body>
@@ -453,5 +454,6 @@ function render(D){
 fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{render(D);reveal();moment()}).catch(()=>{document.getElementById('heroSub').textContent='Não foi possível carregar os dados. Tenta recarregar a página.'});
 }
 </script>
+<script src="xmas.js"></script>
 </body>
 </html>
